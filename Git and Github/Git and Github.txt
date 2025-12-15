@@ -1,0 +1,58 @@
+==================================Git and Github==================================
+
+1. What is git?
+Ans: Git is a version control system. For example we have different updates in a app that we are using right..!! Like that We can save the versions and have control over them
+
+2. What is github?
+Ans Github is the Web application or an application which is used to store the git repositories in it. 
+==================================Basic commands in git==================================
+
+1. Git init : This command is used to initialise git for a particular folder....
+
+
+2: mkdir name _of_the_directory: This command is used to create directory in a folder or in a particular path that you are in.....
+
+
+3: Git status: Git status is used to check about the current status of the local git repository where we can see latest changes made for the repository. it shows the un-committed changes only....
+
+
+4: ls: ls command is used to see the list of folders are files avalable in a directory......
+
+
+5: ls -a : This command is used to check the hidden files in a particular path
+
+
+6: git add . or git add file_name: This command is used to add the files to the staging process.....
+
+
+7: git commit -m"Commit message": To commit the changes to the repository which is used after the "git add ." command where -m is the commit message to understand what the commit is for. It gives us a commit ID which is useful for us
+
+
+8: git stash: This command is used when we are don't want to commit but we still might want to use it for future then we can use this command to stash them.
+
+
+9: git stash pop: This command is used to bring back the updates which are is stash stage.
+
+
+10: git reset commit_code: This command is used when we want to go back to a particular commit which was made after so many commits. Where we need to just give the commit code with the command to go to that particular commit.
+
+
+11: git stash clear: This is used to clear the changes that are is stash stage....
+
+
+12: git branch branch_name: This commands creates a new branch to work....
+
+
+13: git checkout branch_name: It changes the head of the git. Which means the changes that we are going to make after this command will affect that particular branch....
+
+
+14: git merge feature_branch_name: This command is used when we are in a particular branch we need to merge with a different feature_branch or main branch.... 
+
+
+15: Fork: Fork is not a command but when we try to use other projects and import to our github profile we use this option from github....
+
+
+16: git clone url: This command is used when we want to cone the repository from a github profile1....
+
+
+17: git remote add upstream url: This command is used when we need to mention a upstream  or source of the particular project we use this command....
