@@ -56,3 +56,15 @@ Ans Github is the Web application or an application which is used to store the g
 
 
 17: git remote add upstream url: This command is used when we need to mention a upstream  or source of the particular project we use this command....
+
+
+18: vi file_name: This command in used to edit a particular file from the console....
+
+
+19: git pull origin main: The git pull command is used to update your local repository with the latest changes from a remote repository.
+
+
+20: git rebase -i: This command is used to merge multiple commands with one of the commit. we need to pick in which commit we need to merge then we need use "s" keyword on other commits which means Squash. Those s commits will grouped to the pickup commit.
+
+
+21: Merge Conflicts: Merge conflicts arises when 2 or more people trying to make changes in the same file. It will give merge conflicts....
